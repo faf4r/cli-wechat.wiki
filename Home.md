@@ -1,1 +1,1 @@
-Welcome to the cli-wechat wiki!
+[解决在云服务上部署的环境问题](https://github.com/faf4r/cli-wechat/wiki/%E5%9C%A8%E4%BA%91%E6%9C%8D%E5%8A%A1%E5%99%A8%E4%B8%8A%E9%83%A8%E7%BD%B2%E8%AF%A5%E9%A1%B9%E7%9B%AE%E7%9A%84%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE)
